@@ -72,7 +72,7 @@ class BeautifulPresentation {
         // Apply images to slides
         this.slides.forEach((slide, index) => {
             if (index < shuffledImages.length) {
-                slide.style.backgroundImage = `url('images/${shuffledImages[index]}')`;
+                slide.style.backgroundImage = `url('public/images/${shuffledImages[index]}')`;
             }
         });
     }
@@ -357,7 +357,7 @@ class BeautifulPresentation {
                 <h3 style="color: #ff6b9d; margin-bottom: 15px;">🎵 Audio Issue</h3>
                 <p style="margin-bottom: 20px;">The audio file couldn't be loaded. Please check:</p>
                 <ul style="text-align: left; margin-bottom: 20px;">
-                    <li>File exists: videoplayback.m4a</li>
+                    <li>File exists: public/videoplayback.m4a</li>
                     <li>File is not corrupted</li>
                     <li>Browser supports M4A format</li>
                 </ul>
